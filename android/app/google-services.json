@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "905322421777",
+    "project_id": "eclife-9a3cd",
+    "storage_bucket": "eclife-9a3cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905322421777:android:86dc718009730071fcdbb0",
+        "android_client_info": {
+          "package_name": "com.YouOne.eclife"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "905322421777-r7pcuk5foeg440e9ik42ranek04obrat.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZYImGS69mwjAZxBy8-0RITyAobljd3cc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "905322421777-r7pcuk5foeg440e9ik42ranek04obrat.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "905322421777-j0o3kp94o1unnqvjt4232u19a9u3q540.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.YouOne.eclife"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

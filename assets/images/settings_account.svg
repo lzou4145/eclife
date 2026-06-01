@@ -1,0 +1,35 @@
+<svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(12.5 10) scale(0.75 0.750214)">
+    <path d="M3.33302 5.83112C4.71373 5.83112 5.83302 4.71225 5.83302 3.33207C5.83302 1.95188 4.71373 0.833017 3.33302 0.833017C1.9523 0.833017 0.833017 1.95188 0.833017 3.33207C0.833017 4.71225 1.9523 5.83112 3.33302 5.83112Z" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(4.1666 2.5) scale(0.800072 0.800307)">
+    <path d="M4.16635 7.49715C6.0073 7.49715 7.49968 6.00533 7.49968 4.16508C7.49968 2.32483 6.0073 0.833017 4.16635 0.833017C2.3254 0.833017 0.833017 2.32483 0.833017 4.16508C0.833017 6.00533 2.3254 7.49715 4.16635 7.49715Z" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(1.6666 12.5) scale(0.800072 0.750286)">
+    <path d="M7.49968 0.833017H4.16635C3.28229 0.833017 2.43445 1.18407 1.80933 1.80896C1.18421 2.43384 0.833017 3.28136 0.833017 4.16508V5.83112" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(17.334 13.416) scale(0.310367 0.130447)">
+    <path d="M1.58324 1.08324L0.833243 0.833243" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(11.916 11.334) scale(0.310365 0.130447)">
+    <path d="M1.58324 1.08324L0.833243 0.833243" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(13.834 14.834) scale(0.130447 0.310367)">
+    <path d="M0.833243 1.58324L1.08324 0.833243" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(15.916 9.416) scale(0.130447 0.310366)">
+    <path d="M0.833243 1.58324L1.08324 0.833243" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(16 14.75) scale(0.13361 0.41754)">
+    <path d="M0.833238 1.16657L1.66657 0.833238" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(13.666 9.416) scale(0.13361 0.41754)">
+    <path d="M0.833238 1.16657L1.66657 0.833238" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(11.916 13.5) scale(0.41754 0.13361)">
+    <path d="M1.16657 1.66657L0.833238 0.833238" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(17.25 11.166) scale(0.333359 0.167516)">
+    <path d="M0.833238 1.16657L1.66657 0.833238" stroke="#99A1AF" stroke-width="1.66603" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
